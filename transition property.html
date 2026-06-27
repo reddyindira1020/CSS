@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     body{
+            height: 100vh;
+            width:100wh;
+            /*border:2px solid red;*/
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        #box{
+            height: 100px;
+            width:100px;
+            background-color:red; 
+        }
+        #box:hover{
+            /*transform: translatex(100px);*/
+            /*transform: scale(2);*/
+            transform: rotate(270deg);
+            border-radius: 50px;
+            background-color: yellow;
+            /*transform: skew(60deg,60deg);*/
+            transition-property: all;
+            transition-timing-function:linear;
+            transition-duration:10s;
+            /*transition-delay: 2s;*/
+        }
+    </style>
+</head>
+<body>
+    <div id="box"></div>
+</body>
+</html>

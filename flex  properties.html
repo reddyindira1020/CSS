@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            height: 100vh;
+            width:100vw;
+            border:2px solid red;
+            display:flex;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-direction: row-reverse;
+            gap:10px;
+            flex-wrap: wrap;
+        }
+        #box1,#box2,#box3,#box4,#box5,#box6,#box7{
+            height:100px;
+            width:100px;
+            border:2px solid black;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            background-color: darkolivegreen;
+        }
+        #box1{
+            flex-grow: 0;
+        }
+        #box5{
+            flex-shrink:5;
+        }
+        #box5{
+            order: 4;
+            align-self: flex-end;
+        }
+        #box2{
+            align-self: flex-start;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="box1">item1</div>
+    <div id="box2">item2</div>
+    <div id="box3">item3</div>
+    <div id="box4">item4</div>
+    <div id="box5">item5</div>
+    <div id="box6">item6</div>
+    <div id="box7">item7</div>
+
+</body>
+</html>

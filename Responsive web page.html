@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #navbar{
+            height:100px;
+            width:100vw; 
+            background-color: violet; 
+
+        }
+        /*for phone display*/
+        @media screen and (min-width:0px) and (max-width:400px) {
+            #navbar{
+                background-color: blue;
+            }    
+        }
+        /*for tab display*/
+        @media screen and (min-width:401px) and (max-width:500px){
+            #navbar{
+                background-color: chartreuse;
+            }
+        }
+        /*for laptop display*/
+        @media screen and (min-width:501px) and (max-width:600px){
+            #navbar{
+                background-color: gold;
+            }
+        }
+        @media screen and (min-width:601px) and (max-width:800px){
+            #navbar{
+                background-color: violet;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar"></div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+#box{
+    height: 200px;
+    width: 200px;
+    border: 1px solid black;
+    background: linear-gradient(red, yellow);
+}
+#box1{
+    height: 200px;
+    width: 200px;
+    background: linear-gradient(violet, indigo, blue, green, yellow, orange, red);
+}
+#box2{
+    height: 200px;
+    width: 200px;
+    background: linear-gradient( blue 10%,indigo 10%, indigo 40%, violet 40%, violet 70%, red 70%);   
+}
